@@ -1,0 +1,2573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mugeshwaran M — Industrial Security Operations, EHS & Fire Safety Coordination, Manpower & Administration Professional. B.Com, MBA (HRM Pursuing), NCC 'C' SUO." />
+  <meta name="author" content="Mugeshwaran M" />
+  <meta property="og:title" content="Mugeshwaran M | Industrial Security, EHS & Operations" />
+  <meta property="og:description" content="Personal portfolio of Mugeshwaran M — Security Operations, SOP Implementation, EHS & Fire Safety Coordination, and HR Management." />
+  <meta property="og:type" content="website" />
+  <title>Mugeshwaran M — Industrial Security, EHS &amp; Operations</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23d4a853'/%3E%3Cstop offset='100%25' stop-color='%239f732d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230f1f33'/%3E%3Crect x='4' y='4' width='56' height='56' rx='11' fill='none' stroke='url(%23g)' stroke-width='2.5'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='26' fill='%23d4a853'%3EMM%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy-950: #0a1524;
+      --navy-900: #0f1f33;
+      --navy-800: #162b45;
+      --navy-700: #1f3a5c;
+      --slate-600: #3d526a;
+      --slate-500: #5b6f86;
+      --slate-400: #8798aa;
+      --slate-200: #dce3ec;
+      --slate-100: #edf1f6;
+      --canvas: #f7f8fa;
+      --surface: #ffffff;
+      --gold-600: #9f732d;
+      --gold-500: #b88a44;
+      --gold-400: #d4a853;
+      --gold-100: #f7f0e2;
+      --emerald-600: #0f766e;
+      --emerald-500: #10b981;
+      --emerald-100: #e6f7f2;
+      --whatsapp: #16a34a;
+      --whatsapp-dark: #15803d;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-xs: 0 1px 2px rgba(15, 31, 51, 0.05);
+      --shadow-sm: 0 4px 16px rgba(15, 31, 51, 0.06);
+      --shadow-md: 0 12px 32px rgba(15, 31, 51, 0.1);
+      --shadow-lg: 0 20px 48px rgba(10, 21, 36, 0.18);
+      --container: 1140px;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--canvas);
+      color: var(--navy-900);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ======================== NAVBAR ======================== */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(15, 31, 51, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      transition: background 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .navbar.scrolled {
+      background: rgba(10, 21, 36, 0.96);
+      box-shadow: 0 6px 24px rgba(10, 21, 36, 0.22);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #ffffff;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--gold-400), var(--gold-600));
+      color: var(--navy-950);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: 1rem;
+      letter-spacing: 0.02em;
+      box-shadow: 0 4px 14px rgba(212, 168, 83, 0.28);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-size: 0.96rem;
+      font-weight: 700;
+    }
+
+    .brand-sub {
+      font-size: 0.68rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.64);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.76);
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #ffffff;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      background: var(--gold-400);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.22s ease;
+      border-radius: 2px;
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      transform: scaleX(1);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: linear-gradient(135deg, var(--gold-400), var(--gold-500));
+      color: var(--navy-950);
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 9px 16px;
+      border-radius: 9px;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+      border: none;
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(212, 168, 83, 0.34);
+      filter: brightness(1.04);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.05);
+      color: #ffffff;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mobile-drawer {
+      display: none;
+      background: var(--navy-950);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 16px 24px 22px;
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-drawer a {
+      display: block;
+      padding: 11px 0;
+      font-size: 0.96rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.86);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .mobile-drawer a:last-child {
+      border-bottom: none;
+    }
+
+    /* ======================== HERO ======================== */
+    .hero {
+      position: relative;
+      background:
+        radial-gradient(circle at 82% 18%, rgba(212, 168, 83, 0.14), transparent 42%),
+        radial-gradient(circle at 12% 85%, rgba(31, 58, 92, 0.65), transparent 52%),
+        linear-gradient(145deg, var(--navy-950) 0%, var(--navy-900) 56%, var(--navy-800) 100%);
+      color: #ffffff;
+      padding: 122px 0 72px;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 52px 52px;
+      mask-image: radial-gradient(ellipse at 50% 40%, black 20%, transparent 78%);
+      -webkit-mask-image: radial-gradient(ellipse at 50% 40%, black 20%, transparent 78%);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.34);
+      color: #86efac;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      margin-bottom: 22px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.2);
+      animation: pulse 2.2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.22); }
+      50% { box-shadow: 0 0 0 7px rgba(34, 197, 94, 0.06); }
+    }
+
+    .hero-kicker {
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-400);
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.3rem, 4.6vw, 3.55rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      margin-bottom: 14px;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.06rem, 1.8vw, 1.24rem);
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.88);
+      line-height: 1.45;
+      margin-bottom: 18px;
+    }
+
+    .hero-bio {
+      font-size: 0.98rem;
+      color: rgba(226, 232, 240, 0.78);
+      max-width: 580px;
+      margin-bottom: 30px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+      border: 1px solid transparent;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-400), var(--gold-500));
+      color: var(--navy-950);
+      box-shadow: 0 8px 22px rgba(212, 168, 83, 0.28);
+    }
+
+    .btn-gold:hover {
+      box-shadow: 0 12px 28px rgba(212, 168, 83, 0.36);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #ffffff;
+      box-shadow: 0 8px 22px rgba(22, 163, 74, 0.28);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-dark);
+      box-shadow: 0 12px 26px rgba(22, 163, 74, 0.36);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.07);
+      border-color: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.34);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      padding-top: 26px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .stat-item {
+      padding-right: 8px;
+    }
+
+    .stat-value {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .stat-value span {
+      color: var(--gold-400);
+    }
+
+    .stat-label {
+      font-size: 0.74rem;
+      color: rgba(226, 232, 240, 0.68);
+      margin-top: 3px;
+      line-height: 1.3;
+    }
+
+    /* Profile Command Card */
+    .profile-card {
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .profile-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--gold-400), var(--gold-600), var(--gold-400));
+    }
+
+    .crest-row {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 22px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .crest-emblem {
+      width: 78px;
+      height: 78px;
+      border-radius: 18px;
+      background: linear-gradient(145deg, rgba(212, 168, 83, 0.22), rgba(212, 168, 83, 0.06));
+      border: 1.5px solid rgba(212, 168, 83, 0.55);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .crest-emblem span {
+      font-family: var(--font-serif);
+      font-size: 1.7rem;
+      font-weight: 600;
+      color: var(--gold-400);
+      letter-spacing: 0.04em;
+    }
+
+    .crest-info h2 {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 3px;
+    }
+
+    .crest-role {
+      font-size: 0.82rem;
+      color: var(--gold-400);
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .crest-loc {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.78rem;
+      color: rgba(226, 232, 240, 0.72);
+    }
+
+    .card-section-title {
+      font-size: 0.69rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(226, 232, 240, 0.55);
+      margin-bottom: 10px;
+    }
+
+    .brief-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .brief-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.84rem;
+      color: rgba(241, 245, 249, 0.9);
+      line-height: 1.4;
+    }
+
+    .brief-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: rgba(212, 168, 83, 0.16);
+      color: var(--gold-400);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 20px;
+    }
+
+    .hero-tag {
+      font-size: 0.73rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: rgba(248, 250, 252, 0.92);
+    }
+
+    .card-quick-contact {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: rgba(10, 21, 36, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      font-size: 0.8rem;
+    }
+
+    .card-quick-contact strong {
+      display: block;
+      color: #ffffff;
+      font-size: 0.82rem;
+    }
+
+    .card-quick-contact span {
+      color: rgba(226, 232, 240, 0.65);
+      font-size: 0.72rem;
+    }
+
+    .mini-copy-btn {
+      background: rgba(212, 168, 83, 0.16);
+      border: 1px solid rgba(212, 168, 83, 0.35);
+      color: var(--gold-400);
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 7px;
+      white-space: nowrap;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .mini-copy-btn:hover {
+      background: var(--gold-400);
+      color: var(--navy-950);
+    }
+
+    /* ======================== SECTIONS ======================== */
+    section {
+      padding: 80px 0;
+    }
+
+    .section-alt {
+      background: var(--surface);
+      border-top: 1px solid var(--slate-200);
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 44px;
+    }
+
+    .section-header.center {
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--gold-600);
+      margin-bottom: 10px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 22px;
+      height: 2px;
+      background: var(--gold-500);
+      border-radius: 2px;
+    }
+
+    .section-header.center .eyebrow::after {
+      content: "";
+      width: 22px;
+      height: 2px;
+      background: var(--gold-500);
+      border-radius: 2px;
+    }
+
+    .section-title {
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      font-weight: 800;
+      color: var(--navy-900);
+      letter-spacing: -0.025em;
+      line-height: 1.18;
+      margin-bottom: 12px;
+    }
+
+    .section-desc {
+      font-size: 0.99rem;
+      color: var(--slate-600);
+      line-height: 1.65;
+    }
+
+    /* ======================== ABOUT ======================== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .about-prose {
+      background: var(--surface);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .about-prose p {
+      font-size: 0.97rem;
+      color: var(--slate-600);
+      margin-bottom: 16px;
+    }
+
+    .about-prose p:last-of-type {
+      margin-bottom: 22px;
+    }
+
+    .about-prose strong {
+      color: var(--navy-900);
+    }
+
+    .pillar-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      padding-top: 20px;
+      border-top: 1px solid var(--slate-100);
+    }
+
+    .pillar {
+      background: var(--canvas);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-sm);
+      padding: 13px;
+    }
+
+    .pillar-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-bottom: 3px;
+    }
+
+    .pillar-sub {
+      font-size: 0.74rem;
+      color: var(--slate-500);
+      line-height: 1.35;
+    }
+
+    .tools-card {
+      background: var(--navy-900);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .tools-card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .tools-group {
+      margin-bottom: 18px;
+    }
+
+    .tools-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .tools-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold-400);
+      margin-bottom: 8px;
+    }
+
+    .chip-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 6px 11px;
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #f1f5f9;
+    }
+
+    /* ======================== 7 STRENGTHS ======================== */
+    .strengths-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .strength-card {
+      background: var(--canvas);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      position: relative;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .strength-card:hover {
+      transform: translateY(-4px);
+      background: var(--surface);
+      border-color: rgba(184, 138, 68, 0.48);
+      box-shadow: var(--shadow-md);
+    }
+
+    .strength-card.featured {
+      grid-column: span 3;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 22px;
+      background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-800) 100%);
+      border-color: var(--navy-700);
+      color: #ffffff;
+    }
+
+    .strength-card.featured:hover {
+      background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-700) 100%);
+      border-color: var(--gold-400);
+    }
+
+    .strength-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .strength-card.featured .strength-top {
+      margin-bottom: 0;
+    }
+
+    .strength-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      background: var(--navy-900);
+      color: var(--gold-400);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .strength-card.featured .strength-icon {
+      width: 54px;
+      height: 54px;
+      background: rgba(212, 168, 83, 0.16);
+      border: 1px solid rgba(212, 168, 83, 0.38);
+    }
+
+    .strength-num {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--gold-600);
+      background: var(--gold-100);
+      padding: 4px 9px;
+      border-radius: 6px;
+    }
+
+    .strength-card.featured .strength-num {
+      background: rgba(212, 168, 83, 0.18);
+      color: var(--gold-400);
+    }
+
+    .strength-card h3 {
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+
+    .strength-card.featured h3 {
+      color: #ffffff;
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    .strength-card p {
+      font-size: 0.88rem;
+      color: var(--slate-600);
+      line-height: 1.6;
+    }
+
+    .strength-card.featured p {
+      color: rgba(226, 232, 240, 0.82);
+    }
+
+    /* ======================== EXPERIENCE ======================== */
+    .timeline {
+      position: relative;
+      padding-left: 34px;
+      display: grid;
+      gap: 28px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 11px;
+      top: 12px;
+      bottom: 12px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--gold-500), var(--slate-200));
+    }
+
+    .exp-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 28px 30px;
+      box-shadow: var(--shadow-xs);
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .exp-card:hover {
+      box-shadow: var(--shadow-sm);
+      border-color: rgba(184, 138, 68, 0.42);
+    }
+
+    .exp-dot {
+      position: absolute;
+      left: -34px;
+      top: 32px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 3px solid var(--gold-500);
+      box-shadow: 0 0 0 4px var(--canvas);
+    }
+
+    .exp-dot.current {
+      background: var(--gold-500);
+    }
+
+    .exp-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--slate-100);
+    }
+
+    .exp-role {
+      font-size: 1.22rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      letter-spacing: -0.015em;
+    }
+
+    .exp-company {
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--gold-600);
+      margin-top: 2px;
+    }
+
+    .exp-meta {
+      text-align: right;
+    }
+
+    .exp-date {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--navy-800);
+      background: var(--slate-100);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 5px;
+    }
+
+    .exp-submeta {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--slate-500);
+    }
+
+    .exp-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .exp-list li {
+      position: relative;
+      padding-left: 20px;
+      font-size: 0.92rem;
+      color: var(--slate-600);
+      line-height: 1.6;
+    }
+
+    .exp-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 7px;
+      height: 7px;
+      border-radius: 2px;
+      background: var(--gold-500);
+      transform: rotate(45deg);
+    }
+
+    .exp-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .exp-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--navy-800);
+      background: var(--canvas);
+      border: 1px solid var(--slate-200);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    /* ======================== ENDORSEMENT ======================== */
+    .endorsement-card {
+      position: relative;
+      background:
+        radial-gradient(circle at 95% 10%, rgba(212, 168, 83, 0.16), transparent 36%),
+        linear-gradient(145deg, var(--navy-950), var(--navy-800));
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 44px;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      border: 1px solid rgba(212, 168, 83, 0.25);
+    }
+
+    .endorsement-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold-400);
+      background: rgba(212, 168, 83, 0.14);
+      border: 1px solid rgba(212, 168, 83, 0.34);
+      padding: 6px 13px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+
+    .endorsement-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .quote-mark {
+      font-family: var(--font-serif);
+      font-size: 3.4rem;
+      line-height: 0.8;
+      color: rgba(212, 168, 83, 0.45);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .endorsement-quote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.02rem, 1.8vw, 1.2rem);
+      line-height: 1.72;
+      color: rgba(248, 250, 252, 0.94);
+      margin-bottom: 18px;
+    }
+
+    .endorsement-subquote {
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: rgba(226, 232, 240, 0.78);
+      padding-left: 16px;
+      border-left: 2px solid var(--gold-400);
+    }
+
+    .author-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+
+    .author-name {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .author-honor {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--gold-400);
+      letter-spacing: 0.04em;
+      margin-bottom: 12px;
+    }
+
+    .author-title {
+      font-size: 0.86rem;
+      color: rgba(241, 245, 249, 0.88);
+      line-height: 1.45;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .endorsed-stats {
+      display: grid;
+      gap: 9px;
+      font-size: 0.8rem;
+      color: rgba(226, 232, 240, 0.78);
+    }
+
+    .endorsed-stats div {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .endorsed-stats strong {
+      color: #ffffff;
+    }
+
+    /* ======================== EDUCATION & CREDENTIALS ======================== */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 32px;
+    }
+
+    .col-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      margin-bottom: 18px;
+    }
+
+    .col-label svg {
+      color: var(--gold-600);
+    }
+
+    .edu-stack {
+      display: grid;
+      gap: 14px;
+    }
+
+    .edu-card {
+      background: var(--surface);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-xs);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .edu-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(184, 138, 68, 0.45);
+    }
+
+    .edu-card.highlight {
+      border-left: 4px solid var(--gold-500);
+    }
+
+    .edu-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+
+    .edu-degree {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      line-height: 1.3;
+    }
+
+    .edu-pill {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .pill-pursuing {
+      background: var(--emerald-100);
+      color: var(--emerald-600);
+    }
+
+    .pill-year {
+      background: var(--slate-100);
+      color: var(--navy-800);
+    }
+
+    .edu-school {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--slate-600);
+      margin-bottom: 4px;
+    }
+
+    .edu-note {
+      font-size: 0.8rem;
+      color: var(--slate-500);
+    }
+
+    .cred-card {
+      background: var(--surface);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      box-shadow: var(--shadow-xs);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .cred-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(184, 138, 68, 0.45);
+    }
+
+    .cred-card.ncc-gold {
+      background: linear-gradient(135deg, #fffdf9, #f9f2e4);
+      border-color: rgba(184, 138, 68, 0.4);
+    }
+
+    .cred-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--navy-900);
+      color: var(--gold-400);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-weight: 800;
+      font-size: 0.9rem;
+    }
+
+    .cred-body h4 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-bottom: 3px;
+    }
+
+    .cred-sub {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--gold-600);
+      margin-bottom: 4px;
+    }
+
+    .cred-body p {
+      font-size: 0.8rem;
+      color: var(--slate-600);
+      line-height: 1.5;
+    }
+
+    .sports-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .sport-chip {
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--canvas);
+      border: 1px solid var(--slate-200);
+      color: var(--navy-800);
+    }
+
+    /* ======================== CONTACT ======================== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .contact-methods {
+      display: grid;
+      gap: 14px;
+      align-content: start;
+    }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: var(--shadow-xs);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(184, 138, 68, 0.45);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-card-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .contact-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .ci-email {
+      background: var(--navy-900);
+      color: var(--gold-400);
+    }
+
+    .ci-wa {
+      background: #dcfce7;
+      color: #15803d;
+    }
+
+    .ci-phone {
+      background: var(--slate-100);
+      color: var(--navy-800);
+    }
+
+    .ci-loc {
+      background: var(--gold-100);
+      color: var(--gold-600);
+    }
+
+    .contact-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--slate-500);
+      margin-bottom: 2px;
+    }
+
+    .contact-value {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      word-break: break-word;
+    }
+
+    .contact-hint {
+      font-size: 0.76rem;
+      color: var(--slate-500);
+    }
+
+    .contact-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .icon-action-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--slate-200);
+      background: var(--canvas);
+      color: var(--navy-800);
+      font-size: 0.76rem;
+      font-weight: 600;
+      transition: all 0.16s ease;
+    }
+
+    .icon-action-btn:hover {
+      background: var(--navy-900);
+      border-color: var(--navy-900);
+      color: #ffffff;
+    }
+
+    .icon-action-btn.wa-open {
+      background: var(--whatsapp);
+      border-color: var(--whatsapp);
+      color: #ffffff;
+    }
+
+    .icon-action-btn.wa-open:hover {
+      background: var(--whatsapp-dark);
+      border-color: var(--whatsapp-dark);
+    }
+
+    /* Message Composer */
+    .composer-card {
+      background: var(--surface);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 28px 30px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .composer-card h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      margin-bottom: 4px;
+    }
+
+    .composer-card > p {
+      font-size: 0.85rem;
+      color: var(--slate-500);
+      margin-bottom: 20px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--navy-800);
+      margin-bottom: 6px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid var(--slate-200);
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--navy-900);
+      background: var(--canvas);
+      transition: border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+
+    .form-control:focus {
+      outline: none;
+      background: #ffffff;
+      border-color: var(--gold-500);
+      box-shadow: 0 0 0 3px rgba(184, 138, 68, 0.16);
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 112px;
+    }
+
+    .composer-buttons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    .btn-navy {
+      background: var(--navy-900);
+      color: #ffffff;
+    }
+
+    .btn-navy:hover {
+      background: var(--navy-800);
+    }
+
+    .composer-note {
+      font-size: 0.74rem;
+      color: var(--slate-500);
+      margin-top: 12px;
+      text-align: center;
+    }
+
+    /* ======================== FOOTER ======================== */
+    footer {
+      background: var(--navy-950);
+      color: rgba(226, 232, 240, 0.76);
+      padding: 40px 0 32px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.84rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-400);
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 20px;
+      font-size: 0.78rem;
+      color: rgba(148, 163, 184, 0.78);
+    }
+
+    /* ======================== TOAST ======================== */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--navy-900);
+      color: #ffffff;
+      border: 1px solid rgba(212, 168, 83, 0.45);
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ======================== REVEAL ANIMATION ======================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ======================== RESPONSIVE ======================== */
+    @media (max-width: 980px) {
+      .hero-grid,
+      .about-grid,
+      .endorsement-grid,
+      .edu-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .strengths-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .strength-card.featured {
+        grid-column: span 2;
+      }
+    }
+
+    @media (max-width: 780px) {
+      .nav-links,
+      .nav-actions .nav-cta {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .hero {
+        padding: 102px 0 56px;
+      }
+
+      .hero-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+
+      .pillar-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .strengths-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .strength-card.featured {
+        grid-column: span 1;
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .endorsement-card {
+        padding: 28px 22px;
+      }
+
+      .form-row,
+      .composer-buttons {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .contact-actions {
+        width: 100%;
+      }
+
+      .exp-meta {
+        text-align: left;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+    }
+
+    /* ======================== PRINT / PDF CV ======================== */
+    @media print {
+      @page {
+        margin: 12mm;
+      }
+
+      body {
+        background: #ffffff;
+        color: #111827;
+        font-size: 10pt;
+      }
+
+      .navbar,
+      .mobile-drawer,
+      .hero-buttons,
+      .composer-card,
+      .contact-actions,
+      .mini-copy-btn,
+      footer,
+      .toast {
+        display: none !important;
+      }
+
+      .hero {
+        background: #0f1f33 !important;
+        color: #ffffff !important;
+        padding: 22px !important;
+        border-radius: 10px;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      section {
+        padding: 18px 0 !important;
+      }
+
+      .section-alt {
+        background: #ffffff !important;
+        border: none !important;
+      }
+
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+
+      .exp-card,
+      .edu-card,
+      .cred-card,
+      .endorsement-card,
+      .strength-card {
+        break-inside: avoid;
+        box-shadow: none !important;
+      }
+
+      .endorsement-card {
+        background: #0f1f33 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======================== NAVBAR ======================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Mugeshwaran M home">
+        <div class="brand-mark">MM</div>
+        <div class="brand-text">
+          <span class="brand-name">Mugeshwaran M</span>
+          <span class="brand-sub">Security &amp; Operations</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">Profile</a></li>
+        <li><a href="#strengths">Strengths</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#endorsement">Endorsement</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="nav-cta" onclick="window.print()" title="Print or save this profile as PDF">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          Print CV
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#about">Executive Profile</a>
+      <a href="#strengths">7 Professional Strengths</a>
+      <a href="#experience">Work Experience</a>
+      <a href="#endorsement">Officer Endorsement</a>
+      <a href="#education">Education &amp; NCC Credentials</a>
+      <a href="#contact">Contact Me</a>
+    </div>
+  </header>
+
+  <!-- ======================== HERO ======================== -->
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Available for Security Operations, EHS &amp; Administration Roles
+          </div>
+          <p class="hero-kicker">Industrial Security &bull; EHS &amp; Fire Safety &bull; HR Management</p>
+          <h1>Mugeshwaran M</h1>
+          <p class="hero-subtitle">Disciplined operations leader safeguarding industrial plants, coordinating EHS &amp; emergency response, and driving structured SOP execution.</p>
+          <p class="hero-bio">
+            Bringing 4+ years of hands-on industrial security experience at Ashok Leyland (Ennore Plant), hospitality front-office leadership, and NCC &lsquo;C&rsquo; Senior Under Officer discipline &mdash; complemented by an MBA in Human Resource Management (pursuing) at the University of Madras.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="https://wa.me/916369134969?text=Hello%20Mugeshwaran%2C%20I%20visited%20your%20portfolio%20website%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              WhatsApp @mugeshwaraa
+            </a>
+            <a href="mailto:mugeshwaranmathi@gmail.com?subject=Opportunity%20Inquiry%20%E2%80%93%20Mugeshwaran%20M" class="btn btn-gold">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              Email Me
+            </a>
+            <a href="#strengths" class="btn btn-ghost">
+              Explore Strengths
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-value">4<span>+</span> Yrs</div>
+              <div class="stat-label">Industrial Security &amp; Ops Experience</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">SUO</div>
+              <div class="stat-label">NCC &lsquo;C&rsquo; Rank &bull; Grade B</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">30<span> mo</span></div>
+              <div class="stat-label">Officer-Endorsed Plant Tenure</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">MBA</div>
+              <div class="stat-label">HRM &bull; University of Madras</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Executive Profile Command Card -->
+        <aside class="profile-card" aria-label="Profile Summary">
+          <div class="crest-row">
+            <div class="crest-emblem" aria-hidden="true"><span>MM</span></div>
+            <div class="crest-info">
+              <h2>Mugeshwaran M</h2>
+              <div class="crest-role">Security Officer &amp; Ops Lead</div>
+              <div class="crest-loc">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Ramanathapuram, Tamil Nadu, India
+              </div>
+            </div>
+          </div>
+
+          <div class="card-section-title">Career Highlights</div>
+          <ul class="brief-list">
+            <li>
+              <span class="brief-icon">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+              Ashok Leyland Ennore Plant &mdash; machinery-intensive shop-floor security, logistics &amp; fire response
+            </li>
+            <li>
+              <span class="brief-icon">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              Hotel NNP Grand &mdash; Front Office Manager overseeing visitor flow &amp; service resolution
+            </li>
+            <li>
+              <span class="brief-icon">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </span>
+              Endorsed by Col. Sada S. Peter, Chief Security Officer (ALE)
+            </li>
+          </ul>
+
+          <div class="card-section-title">Key Credentials</div>
+          <div class="tag-row">
+            <span class="hero-tag">NCC &lsquo;C&rsquo; &bull; SUO</span>
+            <span class="hero-tag">B.Com</span>
+            <span class="hero-tag">MBA HR (Pursuing)</span>
+            <span class="hero-tag">SAP</span>
+            <span class="hero-tag">CCTV &amp; Fire Safety</span>
+            <span class="hero-tag">LCV Licensed</span>
+          </div>
+
+          <div class="card-quick-contact">
+            <div>
+              <strong>@mugeshwaraa</strong>
+              <span>WhatsApp Handle &bull; Direct Connect</span>
+            </div>
+            <button class="mini-copy-btn" onclick="copyText('@mugeshwaraa', 'WhatsApp username copied!')">Copy Handle</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ======================== ABOUT / EXECUTIVE PROFILE ======================== -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Executive Profile</div>
+          <h2 class="section-title">Built on discipline, safety rigor, and people-first leadership</h2>
+          <p class="section-desc">Combining frontline plant security experience, structured hospitality administration, and ongoing MBA training in Human Resources.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose reveal">
+            <p>
+              I am an operations-focused security and administration professional trained under retired military and police leadership at <strong>Ashok Leyland&rsquo;s Ennore Plant</strong>. Across machinery-intensive manufacturing environments, I have overseen plant security planning, personnel and material gate control, CCTV surveillance, fire-safety readiness, and emergency response coordination.
+            </p>
+            <p>
+              Complementing my industrial background, my tenure as <strong>Front Office Manager at Hotel NNP Grand</strong> sharpened my composure under pressure, stakeholder communication, visitor coordination, and empathetic complaint resolution. Having earned the rank of <strong>Senior Under Officer (SUO)</strong> in the National Cadet Corps (NCC &lsquo;C&rsquo; Certificate), I value punctuality, calm decision-making, and leading diverse teams with integrity.
+            </p>
+            <p>
+              I am currently pursuing an <strong>MBA in Human Resource Management</strong> from the <strong>University of Madras</strong> to bridge operational safety leadership with modern workforce planning, digital documentation, and organizational excellence.
+            </p>
+
+            <div class="pillar-strip">
+              <div class="pillar">
+                <div class="pillar-title">Plant &amp; Asset Protection</div>
+                <div class="pillar-sub">Gate control, audits, CCTV evidence &amp; logistics oversight.</div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-title">Emergency Readiness</div>
+                <div class="pillar-sub">Fire hydrants, EHS drills &amp; emergency vehicle driving.</div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-title">People &amp; Administration</div>
+                <div class="pillar-sub">Shift rosters, SOP rollout, staff reviews &amp; reporting.</div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="tools-card reveal">
+            <h3>
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="var(--gold-400)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              Tools, Systems &amp; Languages
+            </h3>
+
+            <div class="tools-group">
+              <div class="tools-label">Software &amp; Digital Workflows</div>
+              <div class="chip-wrap">
+                <span class="chip">SAP</span>
+                <span class="chip">MS Office (Word / Excel / PPT)</span>
+                <span class="chip">Digital Shift Logs</span>
+                <span class="chip">Audit &amp; MIS Reporting</span>
+              </div>
+            </div>
+
+            <div class="tools-group">
+              <div class="tools-label">Security &amp; EHS Operations</div>
+              <div class="chip-wrap">
+                <span class="chip">CCTV Surveillance</span>
+                <span class="chip">Fire Hydrants &amp; Extinguishers</span>
+                <span class="chip">Material IN / OUT Control</span>
+                <span class="chip">Emergency Response Vehicle</span>
+                <span class="chip">Law Enforcement Liaison</span>
+              </div>
+            </div>
+
+            <div class="tools-group">
+              <div class="tools-label">Licensing</div>
+              <div class="chip-wrap">
+                <span class="chip">LCV Driving License</span>
+              </div>
+            </div>
+
+            <div class="tools-group">
+              <div class="tools-label">Languages Known</div>
+              <div class="chip-wrap">
+                <span class="chip">Tamil (Native)</span>
+                <span class="chip">English</span>
+                <span class="chip">Hindi</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 7 PROFESSIONAL STRENGTHS ======================== -->
+    <section id="strengths" class="section-alt">
+      <div class="container">
+        <div class="section-header center reveal">
+          <div class="eyebrow">Core Capabilities</div>
+          <h2 class="section-title">7 Professional Strengths</h2>
+          <p class="section-desc">Proven competencies forged on live industrial shop floors, strengthened through NCC officer-cadet leadership, and aligned with corporate EHS &amp; HR governance.</p>
+        </div>
+
+        <div class="strengths-grid">
+          <!-- 01 -->
+          <article class="strength-card featured reveal">
+            <div class="strength-top">
+              <div class="strength-icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+            </div>
+            <div>
+              <h3>Industrial security operations</h3>
+              <p>End-to-end plant security planning, access control, machinery shop-floor vigilance, logistics &amp; material IN/OUT verification, CCTV surveillance, and regular security risk audits across high-activity industrial premises.</p>
+            </div>
+            <span class="strength-num">01</span>
+          </article>
+
+          <!-- 02 -->
+          <article class="strength-card reveal">
+            <div class="strength-top">
+              <div class="strength-icon">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="15" x2="15" y2="15"/><line x1="9" y1="11" x2="15" y2="11"/></svg>
+              </div>
+              <span class="strength-num">02</span>
+            </div>
+            <h3>SOP creation and implementation</h3>
+            <p>Structuring clear, repeatable standard operating procedures for gate control, visitor management, shift handovers, and emergency escalation &mdash; ensuring consistent compliance on the ground.</p>
+          </article>
+
+          <!-- 03 -->
+          <article class="strength-card reveal">
+            <div class="strength-top">
+              <div class="strength-icon">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+              </div>
+              <span class="strength-num">03</span>
+            </div>
+            <h3>Incident investigation and reporting</h3>
+            <p>Detecting and preserving CCTV evidence, documenting security breaches and anomalies accurately, coordinating with law enforcement when legal action is needed, and closing gaps with preventive steps.</p>
+          </article>
+
+          <!-- 04 -->
+          <article class="strength-card reveal">
+            <div class="strength-top">
+              <div class="strength-icon">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+              </div>
+              <span class="strength-num">04</span>
+            </div>
+            <h3>EHS and fire safety coordination</h3>
+            <p>Hands-on operation of fire hydrants and suppression equipment, emergency alarm coordination with external services, plant safety vigilance, and driving security emergency response vehicles.</p>
+          </article>
+
+          <!-- 05 -->
+          <article class="strength-card reveal">
+            <div class="strength-top">
+              <div class="strength-icon">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
+              </div>
+              <span class="strength-num">05</span>
+            </div>
+            <h3>Manpower and shift management</h3>
+            <p>Planning balanced duty rosters, deploying guards effectively across critical posts, monitoring staff performance evaluations, and maintaining smooth team morale across round-the-clock shifts.</p>
+          </article>
+
+          <!-- 06 -->
+          <article class="strength-card reveal">
+            <div class="strength-top">
+              <div class="strength-icon">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              </div>
+              <span class="strength-num">06</span>
+            </div>
+            <h3>Digital process improvement</h3>
+            <p>Applying SAP, MS Office tools, and structured CCTV monitoring workflows to eliminate manual bottlenecks, improve material-movement traceability, and modernize routine security records.</p>
+          </article>
+
+          <!-- 07 -->
+          <article class="strength-card reveal">
+            <div class="strength-top">
+              <div class="strength-icon">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </div>
+              <span class="strength-num">07</span>
+            </div>
+            <h3>Management reporting and documentation</h3>
+            <p>Preparing clean, audit-ready incident logs, security audit summaries, material registers, and staff evaluation records that keep leadership informed and organizations compliance-ready.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== EXPERIENCE ======================== -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Work Experience</div>
+          <h2 class="section-title">Operational track record across manufacturing &amp; hospitality</h2>
+          <p class="section-desc">Hands-on leadership balancing asset protection, emergency response, compliance documentation, and seamless visitor service.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Ashok Leyland -->
+          <article class="exp-card reveal">
+            <div class="exp-dot current" aria-hidden="true"></div>
+            <div class="exp-head">
+              <div>
+                <h3 class="exp-role">Security Officer</h3>
+                <div class="exp-company">Ashok Leyland &mdash; Ennore Plant (via CISS)</div>
+              </div>
+              <div class="exp-meta">
+                <span class="exp-date">Feb 2021 &ndash; Present</span>
+                <span class="exp-submeta">Endorsed 30-mo tenure: Feb 2021 &ndash; Sep 2023</span>
+              </div>
+            </div>
+            <ul class="exp-list">
+              <li>Executed security operations, logistics gate control, and emergency response across machinery-intensive shop floors under retired military and police leadership.</li>
+              <li>Prepared security plans, maintained team duty rosters, and strictly regulated personnel and material IN/OUT movement throughout the plant.</li>
+              <li>Operated CCTV surveillance systems to identify, record, and preserve incidents requiring escalation or legal intervention.</li>
+              <li>Handled fire hydrants and fire-fighting equipment, supported receptionist duties, and drove security emergency response vehicles (LCV licensed).</li>
+              <li>Coordinated directly with local law enforcement and external emergency services during alarms, drills, or security breaches.</li>
+              <li>Conducted regular security audits to identify potential risks, implemented mitigation measures, and maintained accurate incident logs and staff performance evaluations.</li>
+            </ul>
+            <div class="exp-tags">
+              <span class="exp-tag">Plant Security</span>
+              <span class="exp-tag">CCTV Surveillance</span>
+              <span class="exp-tag">Fire Hydrants &amp; EHS</span>
+              <span class="exp-tag">Material Control</span>
+              <span class="exp-tag">Roster Management</span>
+              <span class="exp-tag">SAP &amp; Audit Logs</span>
+            </div>
+          </article>
+
+          <!-- Hotel NNP Grand -->
+          <article class="exp-card reveal">
+            <div class="exp-dot" aria-hidden="true"></div>
+            <div class="exp-head">
+              <div>
+                <h3 class="exp-role">Front Office Manager</h3>
+                <div class="exp-company">Hotel NNP Grand</div>
+              </div>
+              <div class="exp-meta">
+                <span class="exp-date">Mar 2024 &ndash; Oct 2025</span>
+                <span class="exp-submeta">Hospitality Administration &amp; Guest Relations</span>
+              </div>
+            </div>
+            <ul class="exp-list">
+              <li>Managed daily front-desk operations, welcoming visitors and guests while coordinating smoothly across departments for seamless service delivery.</li>
+              <li>Resolved guest inquiries and complaints with empathy, calm composure, and professionalism to protect service quality and build lasting relationships.</li>
+              <li>Strengthened communication, visitor tracking, and administrative coordination across front-facing teams.</li>
+            </ul>
+            <div class="exp-tags">
+              <span class="exp-tag">Front Office Admin</span>
+              <span class="exp-tag">Visitor Coordination</span>
+              <span class="exp-tag">Conflict Resolution</span>
+              <span class="exp-tag">Customer Service</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ENDORSEMENT ======================== -->
+    <section id="endorsement" class="section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Verified Leadership Endorsement</div>
+          <h2 class="section-title">Commended by Chief Security Officer</h2>
+        </div>
+
+        <article class="endorsement-card reveal">
+          <div class="endorsement-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            Official Competency Endorsement &bull; 16 Oct 2023
+          </div>
+
+          <div class="endorsement-grid">
+            <div>
+              <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+              <p class="endorsement-quote">
+                Mr. Mugeshwaran is a smart, physically tough, pleasant young man&hellip; During his 30 months&rsquo; tenure with Leyland, he performed extremely well and to the best of his abilities, under the guidance of retired military / police personnel. He has a vision to become a leader and will be an asset to any organization in which he will work here-after, he has good emotional quotient as well.
+              </p>
+              <p class="endorsement-subquote">
+                &ldquo;He has gained proficiency in Security Operations, logistics operations and Emergency Response in machinery intensive shop floors. He can make a security plan, maintain rosters, control [movement] and material IN and OUT of Plant, observe CCTV surveillance, handle fire hydrants / fire equipment, drive security emergency response vehicles.&rdquo;
+              </p>
+            </div>
+
+            <aside class="author-box">
+              <div class="author-name">Col. Sada Shakayam Peter</div>
+              <div class="author-honor">Veteran &bull; Gunner &bull; Aviator</div>
+              <div class="author-title">Chief Security Officer<br />Ashok Leyland Ennore Plant (ALE)</div>
+              <div class="endorsed-stats">
+                <div><span>Endorsed Tenure</span><strong>30 Months</strong></div>
+                <div><span>Period</span><strong>Feb 2021 &ndash; Sep 2023</strong></div>
+                <div><span>Letter Date</span><strong>16 Oct 2023</strong></div>
+                <div><span>Role / Agency</span><strong>CISS Security Officer</strong></div>
+              </div>
+            </aside>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================== EDUCATION & CREDENTIALS ======================== -->
+    <section id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Academic &amp; Leadership Foundation</div>
+          <h2 class="section-title">Education &amp; Credentials</h2>
+          <p class="section-desc">Combining commerce and HR management studies with Ministry of Defence&ndash;certified NCC leadership credentials.</p>
+        </div>
+
+        <div class="edu-grid">
+          <!-- Left: Education -->
+          <div class="reveal">
+            <h3 class="col-label">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              Education
+            </h3>
+            <div class="edu-stack">
+              <article class="edu-card highlight">
+                <div class="edu-top">
+                  <div class="edu-degree">MBA &ndash; Human Resource Management</div>
+                  <span class="edu-pill pill-pursuing">Pursuing</span>
+                </div>
+                <div class="edu-school">University of Madras, Chennai</div>
+                <div class="edu-note">Jun 2024 &ndash; Present &bull; Leadership, organizational behavior &amp; HR administration</div>
+              </article>
+
+              <article class="edu-card highlight">
+                <div class="edu-top">
+                  <div class="edu-degree">B.Com &ndash; Bachelor of Commerce</div>
+                  <span class="edu-pill pill-year">Alagappa Univ.</span>
+                </div>
+                <div class="edu-school">Sethupathy Government Arts College, Ramanathapuram</div>
+                <div class="edu-note">Affiliated to Alagappa University, Karaikudi &bull; Provisional Degree Exam: Apr 2022</div>
+              </article>
+
+              <article class="edu-card">
+                <div class="edu-top">
+                  <div class="edu-degree">HSC (Class XII) &ndash; Vocational Commerce</div>
+                  <span class="edu-pill pill-year">2017 &bull; 74.1%</span>
+                </div>
+                <div class="edu-school">Syed Ammal Higher Secondary School, Ramanathapuram</div>
+                <div class="edu-note">Tamil Nadu State Board &bull; Commerce, Accountancy &amp; Auditing</div>
+              </article>
+
+              <article class="edu-card">
+                <div class="edu-top">
+                  <div class="edu-degree">SSLC (Class X)</div>
+                  <span class="edu-pill pill-year">2015 &bull; 71.2%</span>
+                </div>
+                <div class="edu-school">Syed Ammal Higher Secondary School, Ramanathapuram</div>
+                <div class="edu-note">Tamil Nadu State Board</div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right: Credentials & Extracurriculars -->
+          <div class="reveal">
+            <h3 class="col-label">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              Certifications &amp; Leadership
+            </h3>
+            <div class="edu-stack">
+              <article class="cred-card ncc-gold">
+                <div class="cred-icon">C</div>
+                <div class="cred-body">
+                  <h4>NCC &lsquo;C&rsquo; Certificate &mdash; Grade &lsquo;B&rsquo;</h4>
+                  <div class="cred-sub">Rank: Senior Under Officer (SUO) &bull; 2021</div>
+                  <p>9 (TN) Bn NCC, Karaikudi &bull; Tamil Nadu, Puducherry &amp; Andaman Nicobar Directorate &bull; Issued under the authority of Ministry of Defence, Government of India.</p>
+                </div>
+              </article>
+
+              <article class="cred-card">
+                <div class="cred-icon">B</div>
+                <div class="cred-body">
+                  <h4>NCC &lsquo;B&rsquo; Certificate &mdash; Grade &lsquo;B&rsquo;</h4>
+                  <div class="cred-sub">Rank: Cadet (CDT) &bull; 2019</div>
+                  <p>9 (TN) Bn NCC, Karaikudi (SGA College, Ramanathapuram) &bull; Ministry of Defence, Government of India.</p>
+                </div>
+              </article>
+
+              <article class="cred-card">
+                <div class="cred-icon" aria-hidden="true">
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
+                </div>
+                <div class="cred-body">
+                  <h4>Driver (LCV &ndash; Light Commercial Vehicle)</h4>
+                  <div class="cred-sub">Emergency Response &amp; Mobility</div>
+                  <p>Endorsed for driving security emergency response vehicles during plant incidents and logistics operations.</p>
+                </div>
+              </article>
+
+              <article class="cred-card">
+                <div class="cred-icon" aria-hidden="true">
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                </div>
+                <div class="cred-body">
+                  <h4>Athletics &amp; Team Sports</h4>
+                  <p>Physical fitness and team discipline built through competitive sports and endurance running.</p>
+                  <div class="sports-strip">
+                    <span class="sport-chip">Kabaddi</span>
+                    <span class="sport-chip">Cricket</span>
+                    <span class="sport-chip">Volleyball</span>
+                    <span class="sport-chip">Athletics (800m &amp; 1200m)</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== CONTACT ======================== -->
+    <section id="contact" class="section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Contact Me</div>
+          <h2 class="section-title">Let&rsquo;s discuss how I can support your team</h2>
+          <p class="section-desc">Reach out directly via email or WhatsApp for roles in Industrial Security Operations, EHS &amp; Fire Safety, Plant Administration, or HR Coordination.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Cards -->
+          <div class="contact-methods reveal">
+            <div class="contact-card">
+              <div class="contact-card-left">
+                <div class="contact-icon ci-email">
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </div>
+                <div>
+                  <div class="contact-label">Email</div>
+                  <div class="contact-value">mugeshwaranmathi@gmail.com</div>
+                  <div class="contact-hint">Preferred for formal role details &amp; interviews</div>
+                </div>
+              </div>
+              <div class="contact-actions">
+                <button class="icon-action-btn" onclick="copyText('mugeshwaranmathi@gmail.com', 'Email address copied!')">Copy</button>
+                <a class="icon-action-btn" href="mailto:mugeshwaranmathi@gmail.com">Send</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-left">
+                <div class="contact-icon ci-wa">
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                </div>
+                <div>
+                  <div class="contact-label">WhatsApp Username</div>
+                  <div class="contact-value">@mugeshwaraa</div>
+                  <div class="contact-hint">Fastest response for quick coordination</div>
+                </div>
+              </div>
+              <div class="contact-actions">
+                <button class="icon-action-btn" onclick="copyText('@mugeshwaraa', 'WhatsApp username copied!')">Copy</button>
+                <a class="icon-action-btn wa-open" href="https://wa.me/916369134969" target="_blank" rel="noopener noreferrer">Chat</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-left">
+                <div class="contact-icon ci-phone">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <div class="contact-label">Phone</div>
+                  <div class="contact-value">+91 63691 34969</div>
+                  <div class="contact-hint">Direct call &amp; WhatsApp number</div>
+                </div>
+              </div>
+              <div class="contact-actions">
+                <button class="icon-action-btn" onclick="copyText('+91 6369134969', 'Phone number copied!')">Copy</button>
+                <a class="icon-action-btn" href="tel:+916369134969">Call</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-left">
+                <div class="contact-icon ci-loc">
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <div class="contact-label">Location</div>
+                  <div class="contact-value">Ramanathapuram, Tamil Nadu</div>
+                  <div class="contact-hint">Open to opportunities across India</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Quick Message Composer -->
+          <div class="composer-card reveal">
+            <h3>Send a Quick Message</h3>
+            <p>Draft your message below and send it directly through WhatsApp or your Email app &mdash; no account or login needed.</p>
+
+            <form id="contactForm" onsubmit="return false;">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="senderName">Your Name</label>
+                  <input type="text" id="senderName" class="form-control" placeholder="e.g. Rajesh Kumar" />
+                </div>
+                <div class="form-group">
+                  <label for="senderOrg">Company / Organization</label>
+                  <input type="text" id="senderOrg" class="form-control" placeholder="e.g. ABC Manufacturing" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="senderTopic">Role / Subject</label>
+                <input type="text" id="senderTopic" class="form-control" placeholder="e.g. Industrial Security Officer / EHS Coordinator" />
+              </div>
+
+              <div class="form-group">
+                <label for="senderMessage">Message</label>
+                <textarea id="senderMessage" class="form-control" placeholder="Share a brief note about the opportunity, location, or best time to connect..."></textarea>
+              </div>
+
+              <div class="composer-buttons">
+                <button type="button" class="btn btn-whatsapp" onclick="sendViaWhatsApp()">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  Send via WhatsApp
+                </button>
+                <button type="button" class="btn btn-navy" onclick="sendViaEmail()">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  Send via Email
+                </button>
+              </div>
+              <p class="composer-note">Direct hand-off to WhatsApp (@mugeshwaraa) or mugeshwaranmathi@gmail.com. No data is stored on any server.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#top" class="brand">
+          <div class="brand-mark">MM</div>
+          <div class="brand-text">
+            <span class="brand-name">Mugeshwaran M</span>
+            <span class="brand-sub">Ramanathapuram, Tamil Nadu</span>
+          </div>
+        </a>
+
+        <div class="footer-links">
+          <a href="#about">Profile</a>
+          <a href="#strengths">Strengths</a>
+          <a href="#experience">Experience</a>
+          <a href="#endorsement">Endorsement</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Mugeshwaran M. All rights reserved.</span>
+        <span>mugeshwaranmathi@gmail.com &bull; WhatsApp: @mugeshwaraa</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold-400)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+    <span id="toastText">Copied!</span>
+  </div>
+
+  <script>
+    // Navbar scroll styling
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 24);
+    }, { passive: true });
+
+    // Mobile drawer toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    menuToggle.addEventListener('click', () => {
+      const open = mobileDrawer.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(open));
+    });
+    mobileDrawer.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Active navigation link highlight
+    const sections = document.querySelectorAll('main section[id]');
+    const navLinks = document.querySelectorAll('#navLinks a');
+    const spyObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+        }
+      });
+    }, { rootMargin: '-40% 0px -50% 0px' });
+    sections.forEach(sec => spyObserver.observe(sec));
+
+    // Scroll reveal animation
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => revealObserver.observe(el));
+
+    // Toast feedback helper
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastText').textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+    }
+
+    // Safe clipboard copy with fallback
+    async function copyText(text, successMsg) {
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+        }
+        showToast(successMsg || 'Copied to clipboard!');
+      } catch {
+        showToast('Copy failed — please select manually.');
+      }
+    }
+
+    // Build message text from composer
+    function composeBody() {
+      const name = document.getElementById('senderName').value.trim();
+      const org = document.getElementById('senderOrg').value.trim();
+      const topic = document.getElementById('senderTopic').value.trim();
+      const msg = document.getElementById('senderMessage').value.trim();
+
+      const lines = ['Hello Mugeshwaran,'];
+      if (name || org) {
+        const who = [name, org ? `from ${org}` : ''].filter(Boolean).join(' ');
+        lines.push(`I am ${who}.`);
+      }
+      if (topic) lines.push(`Regarding: ${topic}`);
+      if (msg) {
+        lines.push('', msg);
+      } else {
+        lines.push('', 'I viewed your portfolio website and would like to connect regarding an opportunity.');
+      }
+      lines.push('', 'Best regards,', name || '');
+      return {
+        subject: topic ? `${topic} — Inquiry for Mugeshwaran M` : 'Inquiry via Portfolio Website — Mugeshwaran M',
+        body: lines.join('\n').trim()
+      };
+    }
+
+    function sendViaWhatsApp() {
+      const { body } = composeBody();
+      const url = `https://wa.me/916369134969?text=${encodeURIComponent(body)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+      showToast('Opening WhatsApp chat...');
+    }
+
+    function sendViaEmail() {
+      const { subject, body } = composeBody();
+      const url = `mailto:mugeshwaranmathi@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = url;
+      showToast('Opening your email app...');
+    }
+  </script>
+</body>
+</html>
